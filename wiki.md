@@ -6,7 +6,7 @@ MATLABはMathWorksという会社が開発・販売している高機能計算�
 
 まず、[MATLAB体験版が取得できるサイト](https://jp.mathworks.com/campaigns/products/trials.html?prodcode=ML)に移動します。このサイトの右側「評価版（体験版のこと）ソフトウェアをダウンロード」にメールアドレスを登録します。すると以下の画面が出てきます。  
 
-![](./MWAregister.png)
+![MWAregister](https://user-images.githubusercontent.com/42032640/77853541-7e7e9900-721f-11ea-95a4-7bcaa85eda1a.png)
 
 ここにメールアドレス、所在国、職業を登録することでアカウントが作製されます。「作製する」をクリックすると「職場団体のメールアドレスを...」と出てきますが、「このメールアドレスで続行」をクリックしてください。　　
 
