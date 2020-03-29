@@ -1,6 +1,6 @@
 # 00_トップページ
 うぃきです。暫定的な割り当てはこんな感じです。
-### 00番台：概要とか導入
+### 00番台：概要とか導入、使用するソフトの入手など
 - [01_概要](https://github.com/YukiOrigane/RobotControlExperiment/wiki/01_%E6%A6%82%E8%A6%81)
 - [02_導入](https://github.com/YukiOrigane/RobotControlExperiment/wiki/02_%E5%B0%8E%E5%85%A5)
 ### 10番台：シミュレーションの使い方の基本
