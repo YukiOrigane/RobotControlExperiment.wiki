@@ -6,7 +6,9 @@
 ### 10番台：シミュレーションの使い方の基本
 - [11_ロボットを動かしてみる](https://github.com/YukiOrigane/RobotControlExperiment/wiki/11_%E3%83%AD%E3%83%9C%E3%83%83%E3%83%88%E3%82%92%E5%8B%95%E3%81%8B%E3%81%97%E3%81%A6%E3%81%BF%E3%82%8B)
 - [12_複雑な入力を入れる](https://github.com/YukiOrigane/RobotControlExperiment/wiki/12_%E8%A4%87%E9%9B%91%E3%81%AA%E5%85%A5%E5%8A%9B%E3%82%92%E5%85%A5%E3%82%8C%E3%82%8B)
-- [13_センサの利用](https://github.com/YukiOrigane/RobotControlExperiment/wiki/13_%E3%82%BB%E3%83%B3%E3%82%B5%E3%81%AE%E5%88%A9%E7%94%A8)
+- [13_光センサの利用](https://github.com/YukiOrigane/RobotControlExperiment/wiki/13_%E3%82%BB%E3%83%B3%E3%82%B5%E3%81%AE%E5%88%A9%E7%94%A8)
+- [14_距離センサを使ってみよう](https://github.com/YukiOrigane/RobotControlExperiment/wiki/14_%E8%B7%9D%E9%9B%A2%E3%82%BB%E3%83%B3%E3%82%B5%E3%82%92%E4%BD%BF%E3%81%A3%E3%81%A6%E3%81%BF%E3%82%88%E3%81%86)
 ### 20番台：制御の練習
 ### 90番台：部内向けドキュメント
 - [91_フィールドの新規作成・変更](https://github.com/YukiOrigane/RobotControlExperiment/wiki/91_%E3%83%95%E3%82%A3%E3%83%BC%E3%83%AB%E3%83%89%E3%81%AE%E6%96%B0%E8%A6%8F%E4%BD%9C%E6%88%90%E3%83%BB%E5%A4%89%E6%9B%B4)
+- [92_外乱やノイズについて](https://github.com/YukiOrigane/RobotControlExperiment/wiki/92_%E5%A4%96%E4%B9%B1%E3%82%84%E3%83%8E%E3%82%A4%E3%82%BA%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
