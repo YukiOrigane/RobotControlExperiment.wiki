@@ -1,11 +1,3 @@
-
-![matrixCDEFResult2](https://user-images.githubusercontent.com/42032640/77942240-4ac27280-72f6-11ea-9f38-cbaeaca20f99.png)
-
-![matrixGHIJa](https://user-images.githubusercontent.com/42032640/77942247-4bf39f80-72f6-11ea-918e-5667fc3841db.png)
-
-
-
-
 MATLABを起動挿せてみましょう。デスクトップやアプリケーションの一覧にある、青とオレンジの山の絵のソフトがMATLABです。これをクリックすればMATLABが起動します。
 
 ![openMATLAB](https://user-images.githubusercontent.com/42032640/77942259-4e55f980-72f6-11ea-913a-a76868395048.png)
