@@ -1,47 +1,29 @@
-![dResult](https://user-images.githubusercontent.com/42032640/77942165-39796600-72f6-11ea-94ee-ecd72f42d6c8.png)
-![for1](https://user-images.githubusercontent.com/42032640/77942171-3b432980-72f6-11ea-827c-867d6c4c7b4d.png)
-![forResult](https://user-images.githubusercontent.com/42032640/77942174-3bdbc000-72f6-11ea-96ce-b77ea5637d53.png)
-![fourArithmetic](https://user-images.githubusercontent.com/42032640/77942179-3c745680-72f6-11ea-8d6c-325a77593752.png)
-![fourArithmeticResult](https://user-images.githubusercontent.com/42032640/77942185-3da58380-72f6-11ea-95ee-7857fe9151e8.png)
-![graphResult](https://user-images.githubusercontent.com/42032640/77942191-3ed6b080-72f6-11ea-9edb-d099b15cb0fd.png)
-![graphSet](https://user-images.githubusercontent.com/42032640/77942195-3f6f4700-72f6-11ea-900a-91db5f9140fa.png)
-![graphSin30](https://user-images.githubusercontent.com/42032640/77942201-40a07400-72f6-11ea-858c-c29d377cb46e.png)
-![if1](https://user-images.githubusercontent.com/42032640/77942209-41390a80-72f6-11ea-9da1-bb529b807daf.png)
-![if1Result](https://user-images.githubusercontent.com/42032640/77942212-41d1a100-72f6-11ea-8a44-1bd3bc86c9a8.png)
-![if2](https://user-images.githubusercontent.com/42032640/77942215-4302ce00-72f6-11ea-9d5f-dcbfe1a6f79a.png)
-![if2Result](https://user-images.githubusercontent.com/42032640/77942219-4433fb00-72f6-11ea-9041-80b85c4788f1.png)
-![matrixABC](https://user-images.githubusercontent.com/42032640/77942222-44cc9180-72f6-11ea-970f-c847944ba384.png)
-![matrixBResult](https://user-images.githubusercontent.com/42032640/77942224-45fdbe80-72f6-11ea-8ad9-807f30712e75.png)
-![matrixBWS](https://user-images.githubusercontent.com/42032640/77942228-47c78200-72f6-11ea-92da-4f934ee806e1.png)
-![matrixCDEF](https://user-images.githubusercontent.com/42032640/77942229-47c78200-72f6-11ea-9c0a-4fb02d6418d2.png)
-![matrixCDEF2](https://user-images.githubusercontent.com/42032640/77942233-48f8af00-72f6-11ea-970c-eb2703ca58f5.png)
-![matrixCDEFResult](https://user-images.githubusercontent.com/42032640/77942237-49914580-72f6-11ea-8160-c2409159405d.png)
+
 ![matrixCDEFResult2](https://user-images.githubusercontent.com/42032640/77942240-4ac27280-72f6-11ea-9f38-cbaeaca20f99.png)
-![matrixGHIJ](https://user-images.githubusercontent.com/42032640/77942244-4b5b0900-72f6-11ea-9e62-05ac11f0f7bc.png)
+
 ![matrixGHIJa](https://user-images.githubusercontent.com/42032640/77942247-4bf39f80-72f6-11ea-918e-5667fc3841db.png)
-![matrixGHIJcorrect](https://user-images.githubusercontent.com/42032640/77942251-4d24cc80-72f6-11ea-93fb-9e5d7eed26cd.png)
-![matrixGHIJerror](https://user-images.githubusercontent.com/42032640/77942255-4dbd6300-72f6-11ea-84c3-1d1427ab7ff9.png)
-![openMATLAB](https://user-images.githubusercontent.com/42032640/77942259-4e55f980-72f6-11ea-913a-a76868395048.png)
+
+
 
 
 MATLABを起動挿せてみましょう。デスクトップやアプリケーションの一覧にある、青とオレンジの山の絵のソフトがMATLABです。これをクリックすればMATLABが起動します。
 
-![](./practiceImage/openMATLAB.png)
+![openMATLAB](https://user-images.githubusercontent.com/42032640/77942259-4e55f980-72f6-11ea-913a-a76868395048.png)
 
 ## 1. 四則演算をやってみる
 まずは基本となる加減乗除をやってみましょう。まず変数足すは"+"、引くは"-"、掛けるは"*"、割るは"/"の記号を使います。以下のようにa~Zの6つの文字（変数という）と、d~fの文字を定義します。
 
-![](./practiceImage/fourArithmetic.png)
+![fourArithmetic](https://user-images.githubusercontent.com/42032640/77942179-3c745680-72f6-11ea-8d6c-325a77593752.png)
 
 この状態で右上の緑の矢印「実行」をクリックすると...
 
-![](./practiceImage/fourArithmeticResult.png)
+![fourArithmeticResult](https://user-images.githubusercontent.com/42032640/77942185-3da58380-72f6-11ea-95ee-7857fe9151e8.png)
 
 右側に計算結果が出力されました。このとき、右側に表示したくなければb、X、Zのように行の終わりに";"と書くことで非表示にできます。
 d~fもそれぞれa~Z、数値を組み合わせて演算した結果になっています。
 また、左側の「ワークスペース」を見てください。ここには先ほど計算した結果がすべて入っています。;で非表示にしても、ここには結果が格納されています。試しにdをクリックしてみると、
 
-![](./practiceImage/dResult.png)
+![dResult](https://user-images.githubusercontent.com/42032640/77942165-39796600-72f6-11ea-94ee-ecd72f42d6c8.png)
 
 エクセルのような表の1行目（上から下向きに数える↓）の1列目（左から右に数える→）にdの計算結果である9.333...が入っていることがわかります。このように計算結果が保存されます。
 表のようになっているのは、後で使う「配列」や「行列」を使うのに適しているからです。
@@ -53,28 +35,28 @@ d~fもそれぞれa~Z、数値を組み合わせて演算した結果になっ�
 まずは次の図のようにA、B、Cを定義します。zeros(X,Y)はX行Y列の2次元行列をつくり、それぞれの値（要素）を0とします。今回は3行5列の行列Aを作ります。BはAや、B自身の値をコードの上から順に操作していきます。12行目では、1行目から順々に実行してきたBの結果を表示します。  
 ここで、先頭にclear...などとありますが、これは先ほどの実行結果a~Zなどを、新しい実行の前にワークスペースから消しておくためです。意図せず値が残っていると、うっかり使ってしまい間違った結果になります。必要無ければ消しておくのが安全です。
 
-![](./practiceImage/matrixABC.png)
+![matrixABC](https://user-images.githubusercontent.com/42032640/77942222-44cc9180-72f6-11ea-970f-c847944ba384.png)
 
 実行結果は次の図の通りです。右側の出力欄にある通りAがゼロ行列となっています。出力Aの下にあるのがコード8行目を実行した際のBの出力です。Aのすべての要素に1を足した行列になっています。ここからさらに10、11行目でBの1行1列目(1,1)、1行3列目(1,3)にそれぞれ100、50の値を代入しています。この結果がコード12行目により出力に表示されています。
 
-![](./practiceImage/matrixBResult.png)
+![matrixBResult](https://user-images.githubusercontent.com/42032640/77942224-45fdbe80-72f6-11ea-8ad9-807f30712e75.png)
 
 左下のワークスペースにあるBも最終結果通りになっています。
 
-![](./practiceImage/matrixBWS.png)
+![matrixBWS](https://user-images.githubusercontent.com/42032640/77942228-47c78200-72f6-11ea-92da-4f934ee806e1.png)
 
 ### 2.2 行列の値と形
 
 つぎは画像のようにC、D、E、Fを定義します。Cは[]で閉じられていて、数字の区切りが","と";"の2種類あります。これは行列を1行目から順に数値を入れています。;が行の切れ目で、この場合Cの1行目は左から1、2、3で、2行目が4、5、6で、3行目が7、8、9と続きます。D、E、FがそれぞれCを操作したものですが、この結果を見てみましょう。
 
-![](./practiceImage/matrixCDEF2.png)
+![matrixCDEF](https://user-images.githubusercontent.com/42032640/77942229-47c78200-72f6-11ea-9c0a-4fb02d6418d2.png)
 
 実行結果は図の通りです。Cは3X3行列となっています。DはCの2行目に
 相当します。これは":"が「その行or列の全ての要素」を意味するからです。D=C(2,:)は「Cの2行目にある全ての列要素」を意味するため、2行目が丸々コピーされました。  
 同じようにE=C(:,3)は「Cの3列目にある全ての行要素」を意味するため3列目がコピーされました。  
 このとき、Dのコピーは横一列のまま、Eのコピーは縦一列の並びをそのままコピーしています。行列では要素の個数だけでなく、縦の並びか横の並びかも重要です。
 
-![](./practiceImage/matrixCDEFResult2.png)
+![matrixCDEF2](https://user-images.githubusercontent.com/42032640/77942233-48f8af00-72f6-11ea-970c-eb2703ca58f5.png)
 
 またFはどうでしょう。Cの斜めに入れ替えた形になっています。これは「転置」という行列の変換方法です。詳しくは数学の講義でやりますが、(X,Y)を(Y,X)とするように行と列を入れ替えます。  
 それに応じて行列の形が変えられます。例えば(2,7)が(7,2)となるので、2行7列の横長行列が7行2列の縦長行列になります。
@@ -83,16 +65,16 @@ d~fもそれぞれa~Z、数値を組み合わせて演算した結果になっ�
 
 MATLABでは行列と行列を組み合わせることもできます。1行3列の配列GとHを用意します。これを使って、図にあるような、配列の同じ位置にある要素同士の計算がしたいとします。予想通りになるでしょうか？
 
-![](./practiceImage/matrixGHIJ.png)
+![matrixGHIJ](https://user-images.githubusercontent.com/42032640/77942244-4b5b0900-72f6-11ea-9e62-05ac11f0f7bc.png)
 
 実行結果が出ました。赤のビックリマークが出ています。エラーがあったようです。これを見てみると、Iまでは正しくできているようです。   実はJの求め方が間違っています。欲しい結果はGとHの同じ位置の要素を掛け算したものなのですが、この方法ではもとめられません。  
 その答えは「行列同士の掛け算」という別の操作を行ってしまっているからです。詳しくは行列の講義で習うのですが、その操作は望んでいる「要素同士の掛け算」とは違います。配列・行列同士は、Iの足し算や引き算は直観と同じなので問題ないのですが、掛け算・割り算は異なります。  
 
-![](./practiceImage/matrixGHIJerror.png)
+![matrixGHIJerror](https://user-images.githubusercontent.com/42032640/77942255-4dbd6300-72f6-11ea-84c3-1d1427ab7ff9.png)
 
 しかし掛け算・割り算でも要素同士で計算する方法があります。それは*や/の前に".（ピリオド）"を置いてやることです。これによりMATLABは要素同士の計算をするんだと解釈します。ピリオドを置いた際の実行結果を見てみましょう。
 
-![](./practiceImage/matrixGHIJcorrect.png)
+![matrixGHIJcorrect](https://user-images.githubusercontent.com/42032640/77942251-4d24cc80-72f6-11ea-93fb-9e5d7eed26cd.png)
 
 確かに、望み通り要素同士が掛け算された配列Jが得られました。ただ、今回は行列同士の掛け算も成立できない形だったため、明らかなエラーが出ましたが、場合によっては「望んでる方法ではないんだけど、計算はできてしまう」ことがあります。  
 MATLABも使用者の頭の中は読めないので、計算が成立さえしてしまえばエラーを出しません。そのため使用者は自分の望んだ計算がされていないことに気づかないことがあります。途中途中、望んだ結果が出ているか確認しながらプログラムを書きましょう。後から気づくと萎えます。すごく萎えます。
@@ -105,33 +87,33 @@ MATLABも使用者の頭の中は読めないので、計算が成立さえし�
 ### for文を使ってみる
 for文の機能は「iの値が指定された値になるまでfor~end内を繰り返す」です。次の図のfor~end内を見てください。i=1:length(theta)とあります。これは「最初のiを1として、配列thetaの長さの値になるまでfor~end内を繰り返す。1回endに着く度にiの値を+1する」を表します。言葉ではわかりにくいので、実行すると、
 
-![](./practiceImage/for1.png)
+![for1](https://user-images.githubusercontent.com/42032640/77942171-3b432980-72f6-11ea-827c-867d6c4c7b4d.png)
 
 iの値が1~10まで変化しながら表示されているように、for~end内が配列thetaの要素数だけ繰り返し実行されています。lenght(A)は配列Aの長さを求める関数です。そして、i回目の繰り返しごとのiを配列theta のi番目に代入しています。繰り返しの終わりにはコードには書かれていませんが、暗にi=i+1が実行され、for文の先頭に戻り、再度繰り返すか判断されます。  
 出力の最後のthetaが示すように、配列theta のi番目の値がiになっています。
 
-![](./practiceImage/forResult.png)
+![forResult](https://user-images.githubusercontent.com/42032640/77942174-3bdbc000-72f6-11ea-96ce-b77ea5637d53.png)
 
 ### if文を使ってみる
 if文の機能は「次に示す条件が成立するとき、if~end内を繰り返す」です。  
 次の図のif~end内を見てください。先ほどのfor文の中にif~endの組が2つあります。一方は「i=3ならば中身を実行」もう一方は「iが9より大きければ中身を実行」です。先ほどのfor文の練習の通りならiの値が変わった行く中で、iが3のとき、10の時にそれぞれ実行されるはずです。実行してみると、
 
-![](./practiceImage/if1.png)
+![if1](https://user-images.githubusercontent.com/42032640/77942209-41390a80-72f6-11ea-9da1-bb529b807daf.png)
 
 i=3、i=10の時、それぞれが実行されます。プログラム中で""でくくった文字は出力欄に文章として表示できます。またdisp(A)関数は変数Aの値を表示できます。これより、正しくi=3、i=10の時のみ実行されていることがわかりました。  
 このとき「XXに等しい」という条件は"=="と=を2個使います。"="でないので気を付けてください。
 
-![](./practiceImage/if1Result.png)
+![if1Result](https://user-images.githubusercontent.com/42032640/77942212-41d1a100-72f6-11ea-8a44-1bd3bc86c9a8.png)
 
 if文で使える条件には、「かつ」「または」もあります。「かつ」は"&&"で条件をつなぎ、「または」は"||"で条件をつなぎます。
 この時配列tmp（一時的:tmporaryの略でよく変数名に使う）に'i='、num2str(i)、'だってさ'みたいな3つの要素が入っています。num2str(A)は変数Aの値を文字として認識させる関数です。このようにMATLABの配列には文字を入れることもできます。これをdisp()で文章として出力します。  
 
-![](./practiceImage/if2.png)
+![if2](https://user-images.githubusercontent.com/42032640/77942215-4302ce00-72f6-11ea-9d5f-dcbfe1a6f79a.png)
 
 上側のif文はiが3より大きく6より小さい、すなわちi=4、5のとき実行されています。この時、語尾が「だってさ」となります。実行結果を見ると確かにi=4,5の時だってさ文が出力されています。  
 同じく、下側はiが2より小さいか9より大きい、すなわちi=1、10のときに語尾が「です!!!」の文が出力されています。
 
-![](./practiceImage/if2Result.png)
+![if2Result](https://user-images.githubusercontent.com/42032640/77942219-4433fb00-72f6-11ea-9041-80b85c4788f1.png)
 
 ## グラフにする
 最後はグラフの作製です。MATLBでは数値を求めるだけでなくグラフも描いてくれます。ここでは1~180°の角度におけるsinの値をグラフにしてみましょう。
@@ -142,11 +124,12 @@ $$
 SinValue(1,i) = sin\bigl(\frac{theta(1,i)}{180}\pi\bigr)
 $$
 となります。これをプロット（グラフの描画）します。横軸がthetaの値、縦軸がそのthetaに対応するSinValueの値とします。この描画機能がplot(theta, SinValue)です。そこより下のtitle等はグラフに名前とか単位を記載するためです。これを実行すると、
-![](./practiceImage/graphSet.png)
+
+![graphSet](https://user-images.githubusercontent.com/42032640/77942195-3f6f4700-72f6-11ea-900a-91db5f9140fa.png)
 
 以下のように、出力欄に山形のグラフが出てきました。横軸の90を境に対象で、90の時の値が1です。お気づきの通り、サイン関数の値をグラフにしたものです。このように2次元グラフ描ければ、3次元立体のグラフも描けます。
 
-![](./practiceImage/graphResult.png)
+![graphResult](https://user-images.githubusercontent.com/42032640/77942191-3ed6b080-72f6-11ea-9edb-d099b15cb0fd.png)
 
 いかがでしたでしょうか？もちろん最初は慣れずに不安だと思います。ですが慣れてしまえば、厄介で難しい計算を不安な手計算ですることなく、MATLABですぐに計算できるようになります。系によっては演習等でMATLABを使うので、ここで慣れておくと講義でも怖がることはありません。  
 <br>
