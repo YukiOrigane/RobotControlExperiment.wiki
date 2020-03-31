@@ -4,7 +4,6 @@
 <br>
 早速，下記のリンクから01_概要に飛び，体験を始めてみましょう！！
 
-基本的には，このページの下の方にあるページ一覧から，各自のペースで順番通りに閲覧・進めていただきます。<br>
 ### 00番台：概要とか導入、使用するソフトの入手など
 - [01_概要](https://github.com/YukiOrigane/RobotControlExperiment/wiki/01_%E6%A6%82%E8%A6%81)
 - [02_導入](https://github.com/YukiOrigane/RobotControlExperiment/wiki/02_%E5%B0%8E%E5%85%A5)
