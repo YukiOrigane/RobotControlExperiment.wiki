@@ -12,7 +12,11 @@ X = 100;
 Y = 7.7777777777
 Z = -100000;
 
-d = 
+d = a + b - c
+
+e = X * Y * 0.1
+
+f = X / b
 ```
 ![fourArithmetic](https://user-images.githubusercontent.com/42032640/77942179-3c745680-72f6-11ea-8d6c-325a77593752.png)
 
