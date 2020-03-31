@@ -2,7 +2,11 @@
 ロボット技術研究会の制御体験会にようこそ！<br>
 制御体験会では，簡単なライントレースロボットのシミュレーションを用いて，ロボットの制御を体験できます。<br>
 <br>
-早速，下記のリンクから01_概要に飛び，体験を始めてみましょう！！
+初めて来た人は早速，[01_概要](https://github.com/YukiOrigane/RobotControlExperiment/wiki/01_%E6%A6%82%E8%A6%81)に飛び，体験を始めてみましょう！！
+<br><br>
+#### シミュレーションのzip
+シミュレーション最新版のzipファイルは[こちら](https://github.com/YukiOrigane/RobotControlExperiment/archive/master.zip)から<br>
+<br>
 
 ### 00番台：概要とか導入、使用するソフトの入手など
 - [01_概要](https://github.com/YukiOrigane/RobotControlExperiment/wiki/01_%E6%A6%82%E8%A6%81)
