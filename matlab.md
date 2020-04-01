@@ -19,7 +19,13 @@ MATLABはMathWorksという会社が開発・販売している高機能計算�
 これでアカウントの作製されました。これからインストールを行います。
   
 ### 2. MATLABのインストール
-先ほど作製したアカウントでサインインし、[体験版ダウンロードサイト](https://jp.mathworks.com/campaigns/products/trials.html?s_tid=hp_trial_download)に行きます。「評価版ソフトウェアをダウンロード」の項で「次へ」を押し、メールアドレスの確認と同意をして「送信」を押します。そこで自身のPCのOSのボタンをクリックします。
+先ほど作製したアカウントでサインインし、[体験版ダウンロードサイト](https://jp.mathworks.com/campaigns/products/trials.html?s_tid=hp_trial_download)に行きます。「評価版ソフトウェアをダウンロード」の項で「次へ」を押し、メールアドレスの確認と同意をして「送信」を押します。
+
+![downloadStart](https://user-images.githubusercontent.com/42032640/78100167-f830a580-741e-11ea-97cf-f68d00ca07d9.png)
+
+「送信」を選択すると、次の図のような画面が表示されます。この画面を下にスクロールします。
+
+![scroll](https://user-images.githubusercontent.com/42032640/78100158-f36bf180-741e-11ea-94da-f1f3058b10c9.png)
 
 #### 先ほど，趣味/非営利の個人とした場合，下記画面になるかと思いますが，基本どれでもいいです。おそらく一番軽いのは，赤丸で囲った「レポートの自動生成」かと思います。（要確認）
 ![select package](fig/02.4.PNG))
