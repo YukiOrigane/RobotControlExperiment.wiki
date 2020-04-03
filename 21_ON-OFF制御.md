@@ -34,5 +34,7 @@ u = [0.4; 0];
 実行しましょう。<br>
 ラインから離れずにロボットが走ったと思います。<br>
 
+## 演習
+- ```u```の中身を変えていろいろ遊んでみましょう。
 
 [前のページ](https://github.com/YukiOrigane/RobotControlExperiment/wiki/14_%E8%B7%9D%E9%9B%A2%E3%82%BB%E3%83%B3%E3%82%B5%E3%82%92%E4%BD%BF%E3%81%A3%E3%81%A6%E3%81%BF%E3%82%88%E3%81%86) | [次のページ](https://github.com/YukiOrigane/RobotControlExperiment/wiki/22_P%E5%88%B6%E5%BE%A1)
