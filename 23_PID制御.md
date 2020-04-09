@@ -15,11 +15,8 @@
 数式でみてみましょう。<br>
 目標値をr，計測値をz，その差をe，定数倍のゲインをKp，入力をuとすると<br>
 <img src="https://latex.codecogs.com/gif.latex?u=K_{p}e" title="u=K_{p}e" />
-
 <br>
-
 <img src="https://latex.codecogs.com/gif.latex?e=r-z" title="e=r-z" />
-
 <br>
 となりますね。<br><br>
 ちょっとシミュレーションしてみましょうか<br>
