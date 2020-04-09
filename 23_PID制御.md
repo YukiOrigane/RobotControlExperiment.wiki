@@ -53,10 +53,7 @@ vescosityという変数がrobot.mに書かれていない場合，そのまま�
     r = 0;
     
     if isempty(tr_sensor)
-        tr_sensor = zeros(1, 15);
-        for i = 1:15
-            tr_sensor(1,i) = i-8;
-        end
+        tr_sensor = -7:1:7;
     end
     
     z = 0;
