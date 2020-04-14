@@ -23,7 +23,8 @@
 - [21_ON-OFF制御](https://github.com/YukiOrigane/RobotControlExperiment/wiki/21_ON-OFF%E5%88%B6%E5%BE%A1)
 - [22_P制御](https://github.com/YukiOrigane/RobotControlExperiment/wiki/22_P%E5%88%B6%E5%BE%A1)
 - [23_PI制御](https://github.com/YukiOrigane/RobotControlExperiment/wiki/23_PI%E5%88%B6%E5%BE%A1)
-
+- [24_PD制御](https://github.com/YukiOrigane/RobotControlExperiment/wiki/24_PD%E5%88%B6%E5%BE%A1)
+- 25_PID制御【準備中】
 ### 50番台：課題
 - [51_ライントレース](https://github.com/YukiOrigane/RobotControlExperiment/wiki/51_%E3%83%A9%E3%82%A4%E3%83%B3%E3%83%88%E3%83%AC%E3%83%BC%E3%82%B9)
 - [52_距離センサ](https://github.com/YukiOrigane/RobotControlExperiment/wiki/52_%E8%B7%9D%E9%9B%A2%E3%82%BB%E3%83%B3%E3%82%B5)
